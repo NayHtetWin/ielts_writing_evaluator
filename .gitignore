@@ -1,0 +1,88 @@
+# --- OS & editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# --- Secrets & local env ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# --- Python (backend) ---
+backend/.venv/
+backend/venv/
+.venv/
+venv/
+.python-version
+**/__pycache__/
+**/*.py[cod]
+**/$py.class
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.hypothesis/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+**/.ipynb_checkpoints/
+
+# --- Node (web-app) ---
+node_modules/
+web-app/node_modules/
+**/node_modules/
+**/.npm/
+**/.pnpm-store/
+**/.yarn/
+**/.parcel-cache/
+**/.next/
+**/.nuxt/
+**/.svelte-kit/
+**/.turbo/
+**/.cache/
+**/*.tsbuildinfo
+web-app/dist/
+web-app/dist-ssr/
+dist/
+**/dist/
+**/dist-ssr/
+coverage/
+**/.vite/
+*.local
+
+# --- Databases & local data ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/uploads/
+uploads/
+
+# --- Logs ---
+logs/
+*.log
+*.out
+*.err
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Docker (optional local artifacts) ---
+.docker/
+
+# --- Cursor ---
+.cursor/

@@ -1,0 +1,36 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    image: ielts-backend:latest
+    container_name: ielts-backend
+    env_file:
+      - ./backend/.env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ielts_data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: ./web-app
+      args:
+        VITE_API_BASE_URL: http://localhost:8000
+    image: ielts-frontend:latest
+    container_name: ielts-frontend
+    ports:
+      - "3030:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  ielts_data:
