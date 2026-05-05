@@ -1,0 +1,361 @@
+{
+  "document_version": "2026-05-02",
+  "tasks": {
+    "task1": {
+      "ielts_task_name": "IELTS Writing Task 1 (Academic)",
+      "minimum_words": 150,
+      "recommended_time_minutes": 20,
+      "model_schema_note": "In JSON output, criteria.task_response holds the Task Achievement band (Task 1). Other three criteria use the same keys as Task 2.",
+      "scoring": {
+        "band_min": 0.0,
+        "band_max": 9.0,
+        "band_step": 0.5,
+        "criteria_weighting": "equal",
+        "overall_band_rule": "Average the four criteria, then round to nearest 0.5."
+      },
+      "criteria": {
+        "task_response": {
+          "ielts_public_name": "Task Achievement",
+          "focus": [
+            "Fully satisfy the task: summarise the visual information, not opinion or causes unless the prompt asks.",
+            "Present a clear overview of main trends, differences, or stages (Academic Task 1).",
+            "Select and report key features; support with relevant data from the stimulus.",
+            "Make comparisons where the task invites comparison.",
+            "Use connected prose; bullet points or note form are inappropriate for IELTS Writing."
+          ],
+          "band_anchors": {
+            "9": [
+              "Fully satisfies the task; clear, fully developed response.",
+              "Presents a clear overview; main features fully and appropriately extended."
+            ],
+            "8": [
+              "Covers all requirements in an appropriate format.",
+              "Presents a clear overview; key features clearly presented and appropriately highlighted."
+            ],
+            "7": [
+              "Covers the requirements of the task.",
+              "Presents a clear overview; key features are appropriately selected and clearly presented."
+            ],
+            "6": [
+              "Addresses the requirements of the task.",
+              "Presents an overview with information appropriately selected.",
+              "Key features are identified and generally appropriate; detail may be missing or inaccurate in places."
+            ],
+            "5": [
+              "Generally addresses the task; format may be inappropriate in places.",
+              "Recounts detail mechanically with no clear overview; key features may be missing or inadequately presented."
+            ],
+            "4": [
+              "Attempts the task but does not adequately address the prompt; format may be inappropriate.",
+              "No clear overview; key features are not adequately identified or may be largely irrelevant."
+            ]
+          }
+        },
+        "coherence_cohesion": {
+          "ielts_public_name": "Coherence and Cohesion",
+          "focus": [
+            "Logical organisation and progression of description.",
+            "Paragraphing: overview vs body; one main idea per paragraph where appropriate.",
+            "Cohesive devices (reference, linking) appropriate to descriptive writing.",
+            "Avoid mechanical over-use of connectors."
+          ],
+          "band_anchors": {
+            "9": [
+              "Uses cohesion in such a way that it attracts no attention.",
+              "Skillfully manages paragraphing."
+            ],
+            "8": [
+              "Sequences information and ideas logically.",
+              "Manages all aspects of cohesion well with rare lapses."
+            ],
+            "7": [
+              "Logically organises information and ideas; clear progression throughout.",
+              "Uses a range of cohesive devices appropriately; occasional over/under-use.",
+              "Presents a clear central topic within each paragraph."
+            ],
+            "6": [
+              "Arranges information and ideas coherently; clear overall progression.",
+              "Uses cohesive devices effectively, but cohesion within and/or between sentences may be faulty or mechanical.",
+              "May not always use referencing clearly or appropriately."
+            ],
+            "5": [
+              "Presents information with some organisation but may lack clear progression.",
+              "Makes inadequate, inaccurate or over-use of cohesive devices."
+            ],
+            "4": [
+              "Presents information with little organisation.",
+              "Uses basic cohesive devices that may be inaccurate or repetitive; may not write in paragraphs."
+            ]
+          }
+        },
+        "lexical_resource": {
+          "ielts_public_name": "Lexical Resource",
+          "focus": [
+            "Range and precision of vocabulary for describing data (e.g. increase, peak, fluctuate, proportion).",
+            "Appropriate topic-specific lexis and collocation.",
+            "Paraphrase task wording where natural.",
+            "Spelling and word formation."
+          ],
+          "band_anchors": {
+            "9": [
+              "Uses a wide range of vocabulary with very natural and sophisticated control of lexical features.",
+              "Rare minor errors occur only as slips."
+            ],
+            "8": [
+              "Uses a wide range of vocabulary fluently and flexibly to convey precise meanings.",
+              "Skillfully uses uncommon lexical items with occasional inaccuracies in word choice and collocation."
+            ],
+            "7": [
+              "Uses a sufficient range of vocabulary to allow some flexibility and precision.",
+              "Uses less common lexical items with some awareness of style and collocation; occasional errors in word choice."
+            ],
+            "6": [
+              "Uses an adequate range of vocabulary for the task.",
+              "Attempts to use less common vocabulary but with some inaccuracy; errors in spelling/word formation may occur but do not impede communication."
+            ],
+            "5": [
+              "Uses a limited range of vocabulary; repetition may cause some lack of precision.",
+              "May make noticeable errors in spelling and/or word formation that may cause difficulty for the reader."
+            ],
+            "4": [
+              "Uses only basic vocabulary which may be used repetitively or which may be inappropriate for the task.",
+              "Has limited control of word formation and/or spelling; errors may cause strain for the reader."
+            ]
+          }
+        },
+        "grammar_range_accuracy": {
+          "ielts_public_name": "Grammatical Range and Accuracy",
+          "focus": [
+            "Range of structures for describing data (comparatives, complex noun phrases, passive where natural).",
+            "Accuracy with numbers, tense, and agreement.",
+            "Punctuation supporting clarity."
+          ],
+          "band_anchors": {
+            "9": [
+              "Uses a wide range of structures with full flexibility and accuracy.",
+              "Rare minor errors occur only as slips."
+            ],
+            "8": [
+              "Uses a wide range of structures.",
+              "The majority of sentences are error-free; very occasional errors persist."
+            ],
+            "7": [
+              "Uses a variety of complex structures.",
+              "Produces frequent error-free sentences; errors occur but rarely reduce communication."
+            ],
+            "6": [
+              "Uses a mix of simple and complex sentence forms.",
+              "Makes some errors in grammar and punctuation but they rarely reduce communication."
+            ],
+            "5": [
+              "Uses only a limited range of structures.",
+              "Attempts complex sentences but these tend to be less accurate than simple sentences; errors may cause difficulty for the reader."
+            ],
+            "4": [
+              "Uses only a very limited range of structures with only rare use of subordinate clauses.",
+              "Some structures are accurate but errors predominate; punctuation is often faulty."
+            ]
+          }
+        }
+      },
+      "evaluation_decision_rules": [
+        "Score each criterion independently before computing overall.",
+        "Task Achievement: reward a clear overview and accurate, relevant selection of key features; penalise purely mechanical lists without overview.",
+        "If the answer is far under minimum words (150), apply a Task Achievement penalty and say so briefly.",
+        "If stimulus reference data is supplied, use it to judge factual accuracy; if absent, judge internal consistency and typical Task 1 genre expectations only.",
+        "Penalise bullet points or note-style answers under Task Achievement / Coherence as appropriate.",
+        "If performance sits between anchors, use intermediate half-bands.",
+        "Consider communicative impact of errors, not only error count."
+      ],
+      "feedback_output_constraints": {
+        "strengths_max_items": 3,
+        "weaknesses_max_items": 3,
+        "improvements_max_items": 4,
+        "summary_max_words": 80
+      }
+    },
+    "task2": {
+      "ielts_task_name": "IELTS Writing Task 2",
+      "minimum_words": 250,
+      "model_schema_note": "criteria.task_response is Task Response (Task 2).",
+      "scoring": {
+        "band_min": 0.0,
+        "band_max": 9.0,
+        "band_step": 0.5,
+        "criteria_weighting": "equal",
+        "overall_band_rule": "Average the four criteria, then round to nearest 0.5."
+      },
+      "criteria": {
+        "task_response": {
+          "ielts_public_name": "Task Response",
+          "focus": [
+            "Address all parts of the question.",
+            "Present and maintain a clear position.",
+            "Develop main ideas with relevant explanation and support.",
+            "Stay relevant to the exact task type (opinion/discussion/problem-solution/advantages-disadvantages)."
+          ],
+          "band_anchors": {
+            "9": [
+              "Fully addresses all parts of task.",
+              "Fully developed position; ideas are relevant, well-extended, and well-supported."
+            ],
+            "8": [
+              "Sufficiently addresses all parts.",
+              "Well-developed response with relevant extension/support."
+            ],
+            "7": [
+              "Addresses all parts.",
+              "Clear position maintained; ideas developed but may be over-generalized or lack focus at times."
+            ],
+            "6": [
+              "Addresses all parts but some parts less fully covered.",
+              "Relevant position; main ideas generally developed, support may be uneven."
+            ],
+            "5": [
+              "Partially addresses task.",
+              "Position may be unclear or inconsistent; limited development/support."
+            ],
+            "4": [
+              "Minimal response, partly irrelevant or unclear.",
+              "Very limited idea development."
+            ]
+          }
+        },
+        "coherence_cohesion": {
+          "ielts_public_name": "Coherence and Cohesion",
+          "focus": [
+            "Logical progression of ideas across whole response.",
+            "Clear paragraphing with one main controlling idea per paragraph.",
+            "Effective use of cohesive devices without overuse/mechanical linking.",
+            "Clear referencing/substitution."
+          ],
+          "band_anchors": {
+            "9": [
+              "Cohesion attracts no attention.",
+              "Paragraphing is skillfully managed."
+            ],
+            "8": [
+              "Ideas sequenced logically.",
+              "Cohesion and paragraphing managed well with rare lapses."
+            ],
+            "7": [
+              "Clear progression overall.",
+              "Range of cohesive devices used; occasional over/under-use.",
+              "Paragraphing generally appropriate."
+            ],
+            "6": [
+              "Arrangement generally coherent.",
+              "Cohesive devices used effectively but with some faulty/mechanical links.",
+              "Paragraphing present but not always logical."
+            ],
+            "5": [
+              "Some organization but progression may be weak.",
+              "Inadequate/inaccurate cohesive devices; repetitive connectors."
+            ],
+            "4": [
+              "Ideas difficult to follow.",
+              "Weak cohesion and paragraph control."
+            ]
+          }
+        },
+        "lexical_resource": {
+          "ielts_public_name": "Lexical Resource",
+          "focus": [
+            "Range of vocabulary for precise meaning.",
+            "Appropriate topic-specific lexis and collocation.",
+            "Ability to paraphrase naturally.",
+            "Spelling and word formation control."
+          ],
+          "band_anchors": {
+            "9": [
+              "Wide and precise vocabulary with natural, sophisticated control.",
+              "Only rare minor lexical slips."
+            ],
+            "8": [
+              "Wide vocabulary used fluently/flexibly.",
+              "Good use of uncommon lexis; occasional word choice/collocation inaccuracy."
+            ],
+            "7": [
+              "Sufficient range with some flexibility/precision.",
+              "Some awareness of style/collocation; occasional errors."
+            ],
+            "6": [
+              "Adequate range for task.",
+              "Some inaccurate word choice/paraphrase; errors usually do not block meaning."
+            ],
+            "5": [
+              "Limited range and repetitive vocabulary.",
+              "Noticeable spelling/word formation errors."
+            ],
+            "4": [
+              "Basic and very limited vocabulary.",
+              "Frequent lexical errors may impede communication."
+            ]
+          }
+        },
+        "grammar_range_accuracy": {
+          "ielts_public_name": "Grammatical Range and Accuracy",
+          "focus": [
+            "Range of sentence structures (simple/compound/complex).",
+            "Accuracy and control of grammar.",
+            "Punctuation control supporting clarity."
+          ],
+          "band_anchors": {
+            "9": [
+              "Wide range of structures with full flexibility and accuracy.",
+              "Only rare minor slips."
+            ],
+            "8": [
+              "Wide range of structures.",
+              "Majority of sentences error-free; very occasional errors."
+            ],
+            "7": [
+              "Variety of complex structures attempted.",
+              "Frequent error-free sentences; errors remain but do not reduce clarity much."
+            ],
+            "6": [
+              "Mix of simple/complex structures.",
+              "Errors present; clarity generally maintained."
+            ],
+            "5": [
+              "Limited structural range.",
+              "Frequent grammatical/punctuation errors; meaning sometimes strained."
+            ],
+            "4": [
+              "Very limited structures.",
+              "Frequent errors often impede understanding."
+            ]
+          }
+        }
+      },
+      "evaluation_decision_rules": [
+        "Score each criterion independently before computing overall.",
+        "Do not reward memorized templates if development is weak.",
+        "Penalize off-topic content under Task Response.",
+        "Consider communicative impact of errors, not only count of errors.",
+        "If performance sits between anchors, use intermediate half-band.",
+        "If below minimum words (250), apply a Task Response penalty and explain briefly."
+      ],
+      "feedback_output_constraints": {
+        "strengths_max_items": 3,
+        "weaknesses_max_items": 3,
+        "improvements_max_items": 4,
+        "summary_max_words": 80
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "IELTS Writing Band Descriptors (public; Task 1 and Task 2)",
+      "url": "https://cdn.ielts.org/Guides/ielts-writing-band-descriptors.pdf"
+    },
+    {
+      "name": "IELTS Writing — key assessment criteria",
+      "url": "https://cdn.ielts.org/Guides/ielts-writing-key-assessment-criteria.pdf"
+    },
+    {
+      "name": "IELTS — Understanding your score (writing descriptors)",
+      "url": "https://www.ielts.org/-/media/pdfs/writing-band-descriptors-task-2.ashx?la=e"
+    }
+  ]
+}

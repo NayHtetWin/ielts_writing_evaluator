@@ -1,0 +1,77 @@
+{
+    "question1": {
+        "type": "Bar Chart",
+        "question": "The components of GDP in the UK from 1992 to 2000.",
+        "image_url": "backend/sample/ielts-task-1-bar-chart-UK-G.jpg",
+        "ai_context": {
+            "chart_type": "Bar Chart",
+            "topic": "Gross Domestic Product From IT and Service Industry of the UK",
+            "unit": "Percentage of GDP (%)",
+            "data": [
+              {
+                "year": "1992",
+                "it_industry": 6.2,
+                "service_industry": 4.0
+              },
+              {
+                "year": "1994",
+                "it_industry": 8.2,
+                "service_industry": 6.5
+              },
+              {
+                "year": "1996",
+                "it_industry": 7.8,
+                "service_industry": 7.0
+              },
+              {
+                "year": "1998",
+                "it_industry": 12.0,
+                "service_industry": 7.6
+              },
+              {
+                "year": "2000",
+                "it_industry": 14.8,
+                "service_industry": 8.2
+              }
+            ],
+            "key_trends": "Both industries saw an overall increase in their contribution to the UK's GDP between 1992 and 2000. While they started at relatively similar levels, the IT industry experienced significantly faster growth, particularly after 1996, eventually contributing nearly double the percentage of the Service industry by 2000."
+          }
+    },
+    "question2": {
+        "type": "Table",
+        "question": "The proportions of pupils attending four secondary school types between 2000 and 2009.",
+        "image_url": "backend/sample/ielts-table-school-attendance.png",
+        "ai_context": {
+            "chart_type": "Table",
+            "topic": "Proportion of different school types in 2000, 2005, and 2009",
+            "unit": "Percentage (%)",
+            "data": [
+              {
+                "school_type": "Specialist Schools",
+                "2000": 12,
+                "2005": 11,
+                "2009": 10
+              },
+              {
+                "school_type": "Grammar Schools",
+                "2000": 24,
+                "2005": 19,
+                "2009": 12
+              },
+              {
+                "school_type": "Voluntary-controlled Schools",
+                "2000": 52,
+                "2005": 38,
+                "2009": 20
+              },
+              {
+                "school_type": "Community Schools",
+                "2000": 12,
+                "2005": 32,
+                "2009": 58
+              }
+            ],
+            "key_trends": "Community Schools experienced a significant increase, rising from the lowest proportion (12%) in 2000 to the highest (58%) by 2009. Conversely, Voluntary-controlled Schools saw the sharpest decline, dropping from 52% to 20%. Grammar and Specialist schools both experienced gradual declines over the period."
+          }
+    }
+}

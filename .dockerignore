@@ -1,0 +1,48 @@
+# VCS & meta
+.git
+.gitignore
+.dockerignore
+**/.git
+
+# Secrets (never bake into images)
+.env
+.env.*
+!.env.example
+
+# Python — deps, caches, venv
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.hypothesis/
+backend/.venv/
+backend/venv/
+**/*.egg-info/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node — deps & build output
+**/node_modules/
+web-app/dist/
+web-app/dist-ssr/
+**/.vite/
+
+# Local DBs & uploads (use volumes in compose)
+**/*.db
+**/*.db-journal
+**/*.sqlite
+**/*.sqlite3
+backend/uploads/
+uploads/
+
+# Logs & editor noise
+**/*.log
+.idea/
+.vscode/
+.DS_Store
+
+# Docs & tests (shrink context; drop **/tests/ if tests needed in image)
+**/*.md
+**/tests/
